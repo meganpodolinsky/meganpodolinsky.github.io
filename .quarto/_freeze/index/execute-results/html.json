@@ -1,0 +1,15 @@
+{
+  "hash": "bb8ab4409fe003814e840f2c6dd5cfa0",
+  "result": {
+    "engine": "knitr",
+    "markdown": "---\ntitle: \"Megan Podolinsky\"\nabout:\n  template: trestles\n  image-shape: rounded\n  image-width: 15em\n---\n\n\n\n\n## hello world\n\n\n\n\n::: {.cell}\n\n```{.r .cell-code}\n1+2+3+4\n```\n\n::: {.cell-output .cell-output-stdout}\n\n```\n[1] 10\n```\n\n\n:::\n:::\n",
+    "supporting": [],
+    "filters": [
+      "rmarkdown/pagebreak.lua"
+    ],
+    "includes": {},
+    "engineDependencies": {},
+    "preserve": {},
+    "postProcess": true
+  }
+}
